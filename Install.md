@@ -17,8 +17,8 @@
 后台管理框架，有人已经贡献了非常好的项目：vue-element-admin，直接拿来用了，在此感谢 。
 
 ### 安装步骤
-1. 安装node.js，推荐安装LTS版本
-2. 克隆apshop,安装依赖
+1. 安装node.js，推荐安装LTS版本，装最新版即可
+2. 克隆apshop,安装依赖，各依赖包若有新版本，直接更新即可
 `git@github.com:inmyjs/apshop.git`
 `npm install`
 3. 配置数据库
@@ -26,3 +26,7 @@ sequelize支持多种数据库，本项目采用mysql5.7，创建好数据库后
 打开config/config.local.js,配置数据库连接信息，规则详见egg官方说明。
 4. 启动项目
 `npm run dev`
+
+商城访问地址：http://localhost:7001
+商城后台：http://localhost:7001/admin
+初始化后台管理员账户：admin 密码：123456
