@@ -22,6 +22,7 @@
 6. 客服支持
 7. 网站配置
 
+### 商城前端：
 ![](images/1.png)
 ![](images/2.png)
 ![](images/3.png)
@@ -34,6 +35,8 @@
 ![](images/10.png)
 ![](images/11.png)
 ![](images/12.png)
+
+### 商城管理端：
 ![](images/18.png)
 ![](images/13.png)
 ![](images/14.png)
