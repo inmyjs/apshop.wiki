@@ -29,4 +29,4 @@ sequelize支持多种数据库，本项目采用mysql5.7，创建好数据库后
 
 商城访问地址：http://localhost:7001
 商城后台：http://localhost:7001/admin
-初始化后台管理员账户：admin 密码：123456
+后台管理员账户：admin 密码：123456
