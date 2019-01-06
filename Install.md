@@ -12,8 +12,6 @@
 
 选用nunjucks模板引擎的原因是很符合我的编码习惯，像Jade、EJS啥的，我是习惯不了。唯一有个问题是vue也是{{}}，所以我重新定义vue的为${}，跟ECMAScript 6 中定义的模板字符串相同。
 
-前端采用了国外一个h5模板（Olympia responsive Html5 eCommerce），非常精美，在此感谢。
-
 后台管理框架，有人已经贡献了非常好的项目：vue-element-admin，直接拿来用了，在此感谢 。
 
 ### 安装步骤
